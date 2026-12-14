@@ -25,5 +25,5 @@ I'm an **Artificial Intelligence student** at Unicorn University in Prague and a
 ---
 
 ### 📫 How to reach me
-- **LinkedIn:** [linkedin.com/in/ТВОЙ-НИК](https://linkedin.com/in/ТВОЙ-НИК)
+- **LinkedIn:** https://www.linkedin.com/in/dmitriy-ilin-50079b298/
 - **Email:** dima.ilyin.0409@gmail.com
